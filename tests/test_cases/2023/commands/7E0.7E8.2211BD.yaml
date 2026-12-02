@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    P718_OIL_LEVEL_WARN: 1.4428
+    P718_EOT_ECM: 87.6
   response: 7E8056211BD0E17
 - expected_values:
-    P718_OIL_LEVEL_WARN: 1.5048
+    P718_EOT_ECM: 103.1
   response: 7E8056211BD0EB2
