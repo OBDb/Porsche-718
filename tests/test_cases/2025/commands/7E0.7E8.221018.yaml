@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221018
+test_cases:
+- expected_values:
+    P718_CLT_FAN_REQ_AC: 0
+  response: '7E8056210180000'
+- expected_values:
+    P718_CLT_FAN_REQ_AC: 21.99701
+  response: 7E805621018070A

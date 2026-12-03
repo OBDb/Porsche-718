@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221010|fc=1,c=17
+test_cases:
+- expected_values:
+    P718_ENGINE_TORQUE: 0
+  response: '7E8056210100000'
+- expected_values:
+    P718_ENGINE_TORQUE: 62.7
+  response: '7E8056210100273'
+- expected_values:
+    P718_ENGINE_TORQUE: 68.5
+  response: 7E80562101002AD
+- expected_values:
+    P718_ENGINE_TORQUE: 132.9
+  response: '7E8056210100531'

@@ -8,3 +8,11 @@ test_cases:
   response: |-
     775100D6218A024F51C
     77521AA00FFFFFF157F
+- expected_values:
+    P718_TID_RL: 100
+    P718_TPOS_RL: FL
+    P718_TPS_RL: 2.1
+    P718_TPW_RL: 12.7
+  response: |-
+    775100D6218A026AE95
+    77521B300FFFFFF157F

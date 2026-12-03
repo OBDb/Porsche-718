@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22430E
+test_cases:
+- expected_values:
+    P718_NUM_INJECTIONS: 0
+  response: 7E80562430E0000
+- expected_values:
+    P718_NUM_INJECTIONS: 2021
+  response: 7E80562430E07E5
+- expected_values:
+    P718_NUM_INJECTIONS: 3907
+  response: 7E80562430E0F43
+- expected_values:
+    P718_NUM_INJECTIONS: 4832
+  response: 7E80562430E12E0
+- expected_values:
+    P718_NUM_INJECTIONS: 5748
+  response: 7E80562430E1674
+- expected_values:
+    P718_NUM_INJECTIONS: 6035
+  response: 7E80562430E1793
+- expected_values:
+    P718_NUM_INJECTIONS: 6723
+  response: 7E80562430E1A43
+- expected_values:
+    P718_NUM_INJECTIONS: 8016
+  response: 7E80562430E1F50
+- expected_values:
+    P718_NUM_INJECTIONS: 9786
+  response: 7E80562430E263A
+- expected_values:
+    P718_NUM_INJECTIONS: 10439
+  response: 7E80562430E28C7

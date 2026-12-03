@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221160
+test_cases:
+- expected_values:
+    P718_ODO_HD: 7471.893
+  response: '7E80762116000720315'

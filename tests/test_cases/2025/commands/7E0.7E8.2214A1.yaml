@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2214A1
+test_cases:
+- expected_values:
+    P718_RATED_DRIVE_TQ: 1.5
+  response: 7E8076214A10000000F
+- expected_values:
+    P718_RATED_DRIVE_TQ: 23.5
+  response: 7E8076214A1000000EB
+- expected_values:
+    P718_RATED_DRIVE_TQ: 55.5
+  response: 7E8076214A10000022B
+- expected_values:
+    P718_RATED_DRIVE_TQ: 139.5
+  response: 7E8076214A100000573
+- expected_values:
+    P718_RATED_DRIVE_TQ: -32
+  response: 7E8076214A1FFFFFEC0
+- expected_values:
+    P718_RATED_DRIVE_TQ: -26
+  response: 7E8076214A1FFFFFEFC
+- expected_values:
+    P718_RATED_DRIVE_TQ: -18
+  response: 7E8076214A1FFFFFF4C
+- expected_values:
+    P718_RATED_DRIVE_TQ: -5
+  response: 7E8076214A1FFFFFFCE
+- expected_values:
+    P718_RATED_DRIVE_TQ: -2
+  response: 7E8076214A1FFFFFFEC

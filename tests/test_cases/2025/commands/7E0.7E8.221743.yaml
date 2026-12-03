@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221743
+test_cases:
+- expected_values:
+    P718_INTEGRATED_MASS_AIR_SINCE: 0
+  response: '7E8056217430000'
+- expected_values:
+    P718_INTEGRATED_MASS_AIR_SINCE: 678.40848
+  response: '7E8056217430774'
+- expected_values:
+    P718_INTEGRATED_MASS_AIR_SINCE: 1101.52488
+  response: 7E8056217430C1A
+- expected_values:
+    P718_INTEGRATED_MASS_AIR_SINCE: 1257.26016
+  response: 7E8056217430DD0
+- expected_values:
+    P718_INTEGRATED_MASS_AIR_SINCE: 1403.03976
+  response: 7E8056217430F6A
+- expected_values:
+    P718_INTEGRATED_MASS_AIR_SINCE: 1566.2418
+  response: '7E8056217431135'
+- expected_values:
+    P718_INTEGRATED_MASS_AIR_SINCE: 1836.4674
+  response: 7E805621743142D
+- expected_values:
+    P718_INTEGRATED_MASS_AIR_SINCE: 2066.51472
+  response: 7E80562174316B4
+- expected_values:
+    P718_INTEGRATED_MASS_AIR_SINCE: 2176.73832
+  response: 7E80562174317EA

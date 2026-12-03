@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22F43C
+test_cases:
+- expected_values:
+    P718_EXH_GAS_T: 21.4
+  response: 7E80562F43C0266
+- expected_values:
+    P718_EXH_GAS_T: 419.2
+  response: 7E80562F43C11F0
+- expected_values:
+    P718_EXH_GAS_T: 419.6
+  response: 7E80562F43C11F4
+- expected_values:
+    P718_EXH_GAS_T: 423.4
+  response: 7E80562F43C121A
+- expected_values:
+    P718_EXH_GAS_T: 431.1
+  response: 7E80562F43C1267
+- expected_values:
+    P718_EXH_GAS_T: 435.2
+  response: 7E80562F43C1290
+- expected_values:
+    P718_EXH_GAS_T: 441.5
+  response: 7E80562F43C12CF
+- expected_values:
+    P718_EXH_GAS_T: 444.2
+  response: 7E80562F43C12EA
+- expected_values:
+    P718_EXH_GAS_T: 486.4
+  response: 7E80562F43C1490
+- expected_values:
+    P718_EXH_GAS_T: 578.3
+  response: 7E80562F43C1827

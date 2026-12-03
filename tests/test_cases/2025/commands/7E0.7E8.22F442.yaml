@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22F442
+test_cases:
+- expected_values:
+    P718_VPWR: 11.74
+  response: 7E80562F4422DDC
+- expected_values:
+    P718_VPWR: 13.68
+  response: 7E80562F4423570
+- expected_values:
+    P718_VPWR: 14.1
+  response: 7E80562F4423714
+- expected_values:
+    P718_VPWR: 14.18
+  response: 7E80562F4423764
+- expected_values:
+    P718_VPWR: 14.22
+  response: 7E80562F442378C
+- expected_values:
+    P718_VPWR: 14.26
+  response: 7E80562F44237B4
+- expected_values:
+    P718_VPWR: 14.32
+  response: 7E80562F44237F0
+- expected_values:
+    P718_VPWR: 14.34
+  response: 7E80562F4423804

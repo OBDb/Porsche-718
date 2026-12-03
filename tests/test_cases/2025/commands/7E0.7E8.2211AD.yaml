@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2211AD
+test_cases:
+- expected_values:
+    P718_MAF_CMD: 8.1
+  response: 7E8056211AD0051
+- expected_values:
+    P718_MAF_CMD: 17.3
+  response: 7E8056211AD00AD
+- expected_values:
+    P718_MAF_CMD: 17.9
+  response: 7E8056211AD00B3
+- expected_values:
+    P718_MAF_CMD: 19
+  response: 7E8056211AD00BE
+- expected_values:
+    P718_MAF_CMD: 19.3
+  response: 7E8056211AD00C1
+- expected_values:
+    P718_MAF_CMD: 23.1
+  response: 7E8056211AD00E7
+- expected_values:
+    P718_MAF_CMD: 24.3
+  response: 7E8056211AD00F3
+- expected_values:
+    P718_MAF_CMD: 95.7
+  response: 7E8056211AD03BD

@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2211D5
+test_cases:
+- expected_values:
+    P718_HIGH_FUEL_P: 0.004
+  response: 7E8056211D50008
+- expected_values:
+    P718_HIGH_FUEL_P: 0.006
+  response: 7E8056211D5000C
+- expected_values:
+    P718_HIGH_FUEL_P: 0.008
+  response: 7E8056211D50010
+- expected_values:
+    P718_HIGH_FUEL_P: 0.042
+  response: 7E8056211D50054
+- expected_values:
+    P718_HIGH_FUEL_P: 0.052
+  response: 7E8056211D50068
+- expected_values:
+    P718_HIGH_FUEL_P: 9.156
+  response: 7E8056211D54788
+- expected_values:
+    P718_HIGH_FUEL_P: -0.04
+  response: 7E8056211D5FFB0
+- expected_values:
+    P718_HIGH_FUEL_P: -0.034
+  response: 7E8056211D5FFBC
+- expected_values:
+    P718_HIGH_FUEL_P: -0.014
+  response: 7E8056211D5FFE4
+- expected_values:
+    P718_HIGH_FUEL_P: -0.006
+  response: 7E8056211D5FFF4

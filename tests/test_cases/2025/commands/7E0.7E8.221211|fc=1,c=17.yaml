@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221211|fc=1,c=17
+test_cases:
+- expected_values:
+    P718_KNOCK_SNS_C2_V_MS: 0.03379
+  response: 7E8076212110000AD05
+- expected_values:
+    P718_KNOCK_SNS_C2_V_MS: 0.03488
+  response: 7E8076212110000B297
+- expected_values:
+    P718_KNOCK_SNS_C2_V_MS: 0.0363
+  response: 7E8076212110000B9DC
+- expected_values:
+    P718_KNOCK_SNS_C2_V_MS: 0.05
+  response: '7E80762121100010000'

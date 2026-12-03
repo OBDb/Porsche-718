@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2211CD
+test_cases:
+- expected_values:
+    P718_TCO_1_SYS: -40
+  response: 7E8056211CD005A
+- expected_values:
+    P718_TCO_1_SYS: -40
+  response: 7E8056211CD005F
+- expected_values:
+    P718_TCO_1_SYS: -40
+  response: 7E8056211CD0062
+- expected_values:
+    P718_TCO_1_SYS: -40
+  response: 7E8056211CD0063
+- expected_values:
+    P718_TCO_1_SYS: -40
+  response: 7E8056211CD006E
+- expected_values:
+    P718_TCO_1_SYS: -40
+  response: 7E8056211CD0071
+- expected_values:
+    P718_TCO_1_SYS: -40
+  response: 7E8056211CD0074
+- expected_values:
+    P718_TCO_1_SYS: -40
+  response: 7E8056211CD0075
+- expected_values:
+    P718_TCO_1_SYS: 215
+  response: 7E8056211CDFF0E
+- expected_values:
+    P718_TCO_1_SYS: 215
+  response: 7E8056211CDFFCD

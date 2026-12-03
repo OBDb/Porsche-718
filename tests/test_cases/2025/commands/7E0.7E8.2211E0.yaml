@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2211E0
+test_cases:
+- expected_values:
+    P718_CMD_CRANK_TQ: 5.6
+  response: 7E8056211E00038
+- expected_values:
+    P718_CMD_CRANK_TQ: 9.4
+  response: 7E8056211E0005E
+- expected_values:
+    P718_CMD_CRANK_TQ: 10.3
+  response: 7E8056211E00067
+- expected_values:
+    P718_CMD_CRANK_TQ: 10.7
+  response: 7E8056211E0006B
+- expected_values:
+    P718_CMD_CRANK_TQ: 11.2
+  response: 7E8056211E00070
+- expected_values:
+    P718_CMD_CRANK_TQ: 14.1
+  response: 7E8056211E0008D
+- expected_values:
+    P718_CMD_CRANK_TQ: 15.5
+  response: 7E8056211E0009B
+- expected_values:
+    P718_CMD_CRANK_TQ: 17
+  response: 7E8056211E000AA
+- expected_values:
+    P718_CMD_CRANK_TQ: 21.9
+  response: 7E8056211E000DB
+- expected_values:
+    P718_CMD_CRANK_TQ: -63.8
+  response: 7E8056211E0FD82

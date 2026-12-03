@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221136
+test_cases:
+- expected_values:
+    P718_HEIGHT_CORR: 0.97418
+  response: 7E8056211363E59
+- expected_values:
+    P718_HEIGHT_CORR: 0.97424
+  response: 7E8056211363E5A
+- expected_values:
+    P718_HEIGHT_CORR: 0.9743
+  response: 7E8056211363E5B
+- expected_values:
+    P718_HEIGHT_CORR: 0.97436
+  response: 7E8056211363E5C
+- expected_values:
+    P718_HEIGHT_CORR: 0.97442
+  response: 7E8056211363E5D
+- expected_values:
+    P718_HEIGHT_CORR: 0.9746
+  response: 7E8056211363E60

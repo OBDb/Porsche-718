@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2211C8
+test_cases:
+- expected_values:
+    P718_LOW_FUEL_P_ACT: 444.8
+  response: 7E8056211C81160
+- expected_values:
+    P718_LOW_FUEL_P_ACT: 446.1
+  response: 7E8056211C8116D
+- expected_values:
+    P718_LOW_FUEL_P_ACT: 447.2
+  response: 7E8056211C81178
+- expected_values:
+    P718_LOW_FUEL_P_ACT: 447.7
+  response: 7E8056211C8117D
+- expected_values:
+    P718_LOW_FUEL_P_ACT: 454.5
+  response: 7E8056211C811C1
+- expected_values:
+    P718_LOW_FUEL_P_ACT: 461
+  response: 7E8056211C81202
+- expected_values:
+    P718_LOW_FUEL_P_ACT: 466.1
+  response: 7E8056211C81235
+- expected_values:
+    P718_LOW_FUEL_P_ACT: 608.9
+  response: 7E8056211C817C9
+- expected_values:
+    P718_LOW_FUEL_P_ACT: 671
+  response: 7E8056211C81A36

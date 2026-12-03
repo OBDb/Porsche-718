@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2211C9
+test_cases:
+- expected_values:
+    P718_FUEL_PMP_ADPT: 28
+  response: 7E8056211C90118
+- expected_values:
+    P718_FUEL_PMP_ADPT: 28.2
+  response: 7E8056211C9011A
+- expected_values:
+    P718_FUEL_PMP_ADPT: 28.3
+  response: 7E8056211C9011B
+- expected_values:
+    P718_FUEL_PMP_ADPT: 28.4
+  response: 7E8056211C9011C
+- expected_values:
+    P718_FUEL_PMP_ADPT: 29.1
+  response: 7E8056211C90123
+- expected_values:
+    P718_FUEL_PMP_ADPT: 29.5
+  response: 7E8056211C90127
+- expected_values:
+    P718_FUEL_PMP_ADPT: 30.7
+  response: 7E8056211C90133
+- expected_values:
+    P718_FUEL_PMP_ADPT: 31.2
+  response: 7E8056211C90138
+- expected_values:
+    P718_FUEL_PMP_ADPT: 31.7
+  response: 7E8056211C9013D

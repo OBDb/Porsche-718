@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2213F6
+test_cases:
+- expected_values:
+    P718_NL_PRE_0: 2.45354
+  response: 7E8056213F67D9F

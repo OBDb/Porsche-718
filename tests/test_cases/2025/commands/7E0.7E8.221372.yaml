@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221372
+test_cases:
+- expected_values:
+    P718_CAM_ADJ_EXH_BANK_2_SPEC: -5.12
+  response: 7E805621372FD80
+- expected_values:
+    P718_CAM_ADJ_EXH_BANK_2_SPEC: -4.616
+  response: 7E805621372FDBF
+- expected_values:
+    P718_CAM_ADJ_EXH_BANK_2_SPEC: -4.576
+  response: 7E805621372FDC4
+- expected_values:
+    P718_CAM_ADJ_EXH_BANK_2_SPEC: -4.56
+  response: 7E805621372FDC6
+- expected_values:
+    P718_CAM_ADJ_EXH_BANK_2_SPEC: -4.544
+  response: 7E805621372FDC8
+- expected_values:
+    P718_CAM_ADJ_EXH_BANK_2_SPEC: -4.52
+  response: 7E805621372FDCB
+- expected_values:
+    P718_CAM_ADJ_EXH_BANK_2_SPEC: -4.512
+  response: 7E805621372FDCC
+- expected_values:
+    P718_CAM_ADJ_EXH_BANK_2_SPEC: -4.496
+  response: 7E805621372FDCE
+- expected_values:
+    P718_CAM_ADJ_EXH_BANK_2_SPEC: -4.352
+  response: 7E805621372FDE0

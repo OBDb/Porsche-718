@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221213
+test_cases:
+- expected_values:
+    P718_ENVD_CAM_IN_1: 0
+  response: 7E8076212130000A22F
+- expected_values:
+    P718_ENVD_CAM_IN_1: 0
+  response: 7E8076212130000A3D5
+- expected_values:
+    P718_ENVD_CAM_IN_1: 0
+  response: 7E8076212130000A9AD
+- expected_values:
+    P718_ENVD_CAM_IN_1: 0
+  response: 7E8076212130000ACD4
+- expected_values:
+    P718_ENVD_CAM_IN_1: 0
+  response: 7E8076212130000AEDD
+- expected_values:
+    P718_ENVD_CAM_IN_1: 0
+  response: 7E8076212130000B306
+- expected_values:
+    P718_ENVD_CAM_IN_1: 0
+  response: 7E8076212130000BE69
+- expected_values:
+    P718_ENVD_CAM_IN_1: 0
+  response: '7E80762121300010000'
+- expected_values:
+    P718_ENVD_CAM_IN_1: 0
+  response: 7E80762121300013B62

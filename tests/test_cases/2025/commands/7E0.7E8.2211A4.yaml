@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2211A4
+test_cases:
+- expected_values:
+    P718_FUEL_PMP_CMD_DUTY: 10.00058
+  response: 7E8056211A4199A
+- expected_values:
+    P718_FUEL_PMP_CMD_DUTY: 44.71727
+  response: 7E8056211A4727A
+- expected_values:
+    P718_FUEL_PMP_CMD_DUTY: 44.74779
+  response: 7E8056211A4728E
+- expected_values:
+    P718_FUEL_PMP_CMD_DUTY: 44.76305
+  response: 7E8056211A47298
+- expected_values:
+    P718_FUEL_PMP_CMD_DUTY: 44.79357
+  response: 7E8056211A472AC
+- expected_values:
+    P718_FUEL_PMP_CMD_DUTY: 44.83324
+  response: 7E8056211A472C6
+- expected_values:
+    P718_FUEL_PMP_CMD_DUTY: 52.71133
+  response: 7E8056211A486F1

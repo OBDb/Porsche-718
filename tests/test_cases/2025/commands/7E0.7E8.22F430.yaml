@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22F430
+test_cases:
+- expected_values:
+    P718_WARM_UPS: 156
+  response: 7E80462F4309C

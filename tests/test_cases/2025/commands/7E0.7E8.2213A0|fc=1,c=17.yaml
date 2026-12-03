@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2213A0|fc=1,c=17
+test_cases:
+- expected_values:
+    P718_COOLANT_T_MODELED_VALUE: 20.8
+  response: 7E8056213A00B7B
+- expected_values:
+    P718_COOLANT_T_MODELED_VALUE: 22.4
+  response: 7E8056213A00B8B
+- expected_values:
+    P718_COOLANT_T_MODELED_VALUE: 28
+  response: 7E8056213A00BC3
+- expected_values:
+    P718_COOLANT_T_MODELED_VALUE: 34.3
+  response: 7E8056213A00C02

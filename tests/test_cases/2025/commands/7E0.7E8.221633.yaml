@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221633
+test_cases:
+- expected_values:
+    P718_LONGITUDINAL_ACCEL: 0.04
+  response: '7E8056216330028'
+- expected_values:
+    P718_LONGITUDINAL_ACCEL: 0.041
+  response: '7E8056216330029'
+- expected_values:
+    P718_LONGITUDINAL_ACCEL: 0.044
+  response: 7E805621633002C
+- expected_values:
+    P718_LONGITUDINAL_ACCEL: 0.046
+  response: 7E805621633002E
+- expected_values:
+    P718_LONGITUDINAL_ACCEL: 0.049
+  response: '7E8056216330031'
+- expected_values:
+    P718_LONGITUDINAL_ACCEL: 0.051
+  response: '7E8056216330033'
+- expected_values:
+    P718_LONGITUDINAL_ACCEL: 0.054
+  response: '7E8056216330036'
+- expected_values:
+    P718_LONGITUDINAL_ACCEL: 0.055
+  response: '7E8056216330037'

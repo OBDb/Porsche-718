@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2215B7
+test_cases:
+- expected_values:
+    P718_ENG_OIL_SUMP_T: 68.12
+  response: 7E8056215B70B76
+- expected_values:
+    P718_ENG_OIL_SUMP_T: 69.74
+  response: 7E8056215B70B7F
+- expected_values:
+    P718_ENG_OIL_SUMP_T: 71.18
+  response: 7E8056215B70B87
+- expected_values:
+    P718_ENG_OIL_SUMP_T: 72.08
+  response: 7E8056215B70B8C
