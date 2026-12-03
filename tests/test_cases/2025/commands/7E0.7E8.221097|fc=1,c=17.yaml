@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221097|fc=1,c=17
+test_cases:
+- expected_values:
+    P718_GENERATOR_PERFORMANCE: 0
+  response: '7E8056210970000'
+- expected_values:
+    P718_GENERATOR_PERFORMANCE: 697.4352
+  response: 7E805621097004A
+- expected_values:
+    P718_GENERATOR_PERFORMANCE: 801.108
+  response: '7E8056210970055'
+- expected_values:
+    P718_GENERATOR_PERFORMANCE: 951.9048
+  response: '7E8056210970065'

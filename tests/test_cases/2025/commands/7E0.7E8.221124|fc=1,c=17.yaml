@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221124|fc=1,c=17
+test_cases:
+- expected_values:
+    P718_CAMSHAFT_VSS: 0
+  response: '7E8056211240000'
+- expected_values:
+    P718_CAMSHAFT_VSS: 338.25
+  response: '7E8056211240549'
+- expected_values:
+    P718_CAMSHAFT_VSS: 349.25
+  response: '7E8056211240575'
+- expected_values:
+    P718_CAMSHAFT_VSS: 358.75
+  response: 7E805621124059B

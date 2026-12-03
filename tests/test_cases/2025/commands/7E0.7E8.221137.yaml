@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221137
+test_cases:
+- expected_values:
+    P718_FUEL_PART_EVAP: 0
+  response: '7E80462113700'
+- expected_values:
+    P718_FUEL_PART_EVAP: 0.03124
+  response: '7E80462113704'
+- expected_values:
+    P718_FUEL_PART_EVAP: 0.06248
+  response: '7E80462113708'
+- expected_values:
+    P718_FUEL_PART_EVAP: 0.0781
+  response: 7E8046211370A
+- expected_values:
+    P718_FUEL_PART_EVAP: 0.09372
+  response: 7E8046211370C
+- expected_values:
+    P718_FUEL_PART_EVAP: 0.12496
+  response: '7E80462113710'
+- expected_values:
+    P718_FUEL_PART_EVAP: 0.14839
+  response: '7E80462113713'

@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22128A
+test_cases:
+- expected_values:
+    P718_FUEL_T: 18.75
+  response: 7E80462128A59
+- expected_values:
+    P718_FUEL_T: 20.25
+  response: 7E80462128A5B
+- expected_values:
+    P718_FUEL_T: 27
+  response: 7E80462128A64
+- expected_values:
+    P718_FUEL_T: 32.25
+  response: 7E80462128A6B
+- expected_values:
+    P718_FUEL_T: 36
+  response: 7E80462128A70
+- expected_values:
+    P718_FUEL_T: 39.75
+  response: 7E80462128A75
+- expected_values:
+    P718_FUEL_T: 45
+  response: 7E80462128A7C
+- expected_values:
+    P718_FUEL_T: 47.25
+  response: 7E80462128A7F
+- expected_values:
+    P718_FUEL_T: 48.75
+  response: 7E80462128A81

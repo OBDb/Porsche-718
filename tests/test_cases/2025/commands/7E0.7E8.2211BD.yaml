@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.2211BD
+test_cases:
+- expected_values:
+    P718_EOT_ECM: 21.4
+  response: 7E8056211BD0B81
+- expected_values:
+    P718_EOT_ECM: 21.5
+  response: 7E8056211BD0B82
+- expected_values:
+    P718_EOT_ECM: 21.7
+  response: 7E8056211BD0B84
+- expected_values:
+    P718_EOT_ECM: 22.1
+  response: 7E8056211BD0B88
+- expected_values:
+    P718_EOT_ECM: 22.4
+  response: 7E8056211BD0B8B
+- expected_values:
+    P718_EOT_ECM: 23.6
+  response: 7E8056211BD0B97
+- expected_values:
+    P718_EOT_ECM: 24.6
+  response: 7E8056211BD0BA1
+- expected_values:
+    P718_EOT_ECM: 25.7
+  response: 7E8056211BD0BAC

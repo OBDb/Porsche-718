@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2211DD
+test_cases:
+- expected_values:
+    P718_INT_MANIFOLD_P_CMD: 395.9375
+  response: 7E8056211DD13CC
+- expected_values:
+    P718_INT_MANIFOLD_P_CMD: 411.875
+  response: 7E8056211DD1498
+- expected_values:
+    P718_INT_MANIFOLD_P_CMD: 412.8125
+  response: 7E8056211DD14A4
+- expected_values:
+    P718_INT_MANIFOLD_P_CMD: 415.54688
+  response: 7E8056211DD14C7
+- expected_values:
+    P718_INT_MANIFOLD_P_CMD: 417.42188
+  response: 7E8056211DD14DF
+- expected_values:
+    P718_INT_MANIFOLD_P_CMD: 426.09375
+  response: 7E8056211DD154E
+- expected_values:
+    P718_INT_MANIFOLD_P_CMD: 427.34375
+  response: 7E8056211DD155E
+- expected_values:
+    P718_INT_MANIFOLD_P_CMD: 433.04688
+  response: 7E8056211DD15A7
+- expected_values:
+    P718_INT_MANIFOLD_P_CMD: 695
+  response: 7E8056211DD22C0

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211B8
+test_cases:
+- expected_values:
+    P718_AIR_LEAKAGE: 6.4
+  response: 7E8056211B80040
+- expected_values:
+    P718_AIR_LEAKAGE: 6.5
+  response: 7E8056211B80041

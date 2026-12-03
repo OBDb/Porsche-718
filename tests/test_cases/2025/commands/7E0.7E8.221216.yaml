@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221216
+test_cases:
+- expected_values:
+    P718_REL_LOAD: 17.86151
+  response: 7E80562121602FA
+- expected_values:
+    P718_REL_LOAD: 18.33032
+  response: 7E805621216030E
+- expected_values:
+    P718_REL_LOAD: 18.54128
+  response: '7E8056212160317'
+- expected_values:
+    P718_REL_LOAD: 18.79913
+  response: '7E8056212160322'
+- expected_values:
+    P718_REL_LOAD: 19.24449
+  response: '7E8056212160335'
+- expected_values:
+    P718_REL_LOAD: 19.7133
+  response: '7E8056212160349'
+- expected_values:
+    P718_REL_LOAD: 19.99458
+  response: '7E8056212160355'
+- expected_values:
+    P718_REL_LOAD: 44.11466
+  response: 7E805621216075A
+- expected_values:
+    P718_REL_LOAD: 54.21743
+  response: '7E8056212160909'

@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2215C0
+test_cases:
+- expected_values:
+    P718_IAT_RAW: 21.1
+  response: 7E8056215C00B7E
+- expected_values:
+    P718_IAT_RAW: 21.8
+  response: 7E8056215C00B85
+- expected_values:
+    P718_IAT_RAW: 22
+  response: 7E8056215C00B87
+- expected_values:
+    P718_IAT_RAW: 22.2
+  response: 7E8056215C00B89
+- expected_values:
+    P718_IAT_RAW: 22.6
+  response: 7E8056215C00B8D
+- expected_values:
+    P718_IAT_RAW: 22.7
+  response: 7E8056215C00B8E
+- expected_values:
+    P718_IAT_RAW: 22.8
+  response: 7E8056215C00B8F

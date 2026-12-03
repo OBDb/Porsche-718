@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221509
+test_cases:
+- expected_values:
+    P718_AMBIENT_AIR_P: 985.218
+  response: 7E80562150962AE
+- expected_values:
+    P718_AMBIENT_AIR_P: 985.413
+  response: 7E80562150962B3
+- expected_values:
+    P718_AMBIENT_AIR_P: 985.608
+  response: 7E80562150962B8

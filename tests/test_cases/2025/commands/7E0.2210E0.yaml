@@ -1,0 +1,5 @@
+command_id: 7E0.2210E0
+test_cases:
+- expected_values:
+    P718_ODO_2_2: 7665
+  response: 7E8076210E000001DF1

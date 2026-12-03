@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22105E|din=03
+test_cases:
+- expected_values:
+    P718_BAT_V_2: 940.02
+  response: 7E80762105EB7995FFA
+- expected_values:
+    P718_BAT_V_2: 940.18
+  response: 7E80762105EB7A10256
+- expected_values:
+    P718_BAT_V_2: 940.22
+  response: 7E80762105EB7A39ADF
+- expected_values:
+    P718_BAT_V_2: 940.28
+  response: 7E80762105EB7A6C40B

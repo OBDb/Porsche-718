@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22162D
+test_cases:
+- expected_values:
+    P718_FUEL_T_7E0: 20.9
+  response: 7E80562162D0B7C

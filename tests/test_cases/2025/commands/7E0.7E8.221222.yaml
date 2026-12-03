@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221222
+test_cases:
+- expected_values:
+    P718_TQ_LOSS_ADPT_AC_COMP: -2.7
+  response: 7E805621222FFE5

@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221063
+test_cases:
+- expected_values:
+    P718_ENG_OUTLET_ECT_CALC: 20.9
+  response: 7E8056210630B7C
+- expected_values:
+    P718_ENG_OUTLET_ECT_CALC: 21.7
+  response: 7E8056210630B84
+- expected_values:
+    P718_ENG_OUTLET_ECT_CALC: 35
+  response: 7E8056210630C09
+- expected_values:
+    P718_ENG_OUTLET_ECT_CALC: 41.1
+  response: 7E8056210630C46
+- expected_values:
+    P718_ENG_OUTLET_ECT_CALC: 44.4
+  response: 7E8056210630C67
+- expected_values:
+    P718_ENG_OUTLET_ECT_CALC: 46.9
+  response: 7E8056210630C80
+- expected_values:
+    P718_ENG_OUTLET_ECT_CALC: 51.3
+  response: 7E8056210630CAC
+- expected_values:
+    P718_ENG_OUTLET_ECT_CALC: 53.9
+  response: 7E8056210630CC6
+- expected_values:
+    P718_ENG_OUTLET_ECT_CALC: 55.6
+  response: 7E8056210630CD7

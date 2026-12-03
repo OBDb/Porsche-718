@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2211DC
+test_cases:
+- expected_values:
+    P718_MAP_RAW: 395.15625
+  response: 7E8056211DC13C2
+- expected_values:
+    P718_MAP_RAW: 395.9375
+  response: 7E8056211DC13CC
+- expected_values:
+    P718_MAP_RAW: 397.5
+  response: 7E8056211DC13E0
+- expected_values:
+    P718_MAP_RAW: 399.0625
+  response: 7E8056211DC13F4
+- expected_values:
+    P718_MAP_RAW: 407.73438
+  response: 7E8056211DC1463
+- expected_values:
+    P718_MAP_RAW: 409.29688
+  response: 7E8056211DC1477
+- expected_values:
+    P718_MAP_RAW: 411.64062
+  response: 7E8056211DC1495
+- expected_values:
+    P718_MAP_RAW: 682.34375
+  response: 7E8056211DC221E
+- expected_values:
+    P718_MAP_RAW: 985.15625
+  response: 7E8056211DC3142

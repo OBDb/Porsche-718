@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22127B
+test_cases:
+- expected_values:
+    P718_VARIABLE_VLV_TIM_INT_1: 0
+  response: 7E80562127B0000
+- expected_values:
+    P718_VARIABLE_VLV_TIM_INT_1: 31.14316
+  response: 7E80562127B27DD
+- expected_values:
+    P718_VARIABLE_VLV_TIM_INT_1: 31.22556
+  response: 7E80562127B27F8
+- expected_values:
+    P718_VARIABLE_VLV_TIM_INT_1: 31.23471
+  response: 7E80562127B27FB
+- expected_values:
+    P718_VARIABLE_VLV_TIM_INT_1: 31.44833
+  response: 7E80562127B2841
+- expected_values:
+    P718_VARIABLE_VLV_TIM_INT_1: 31.50632
+  response: 7E80562127B2854
+- expected_values:
+    P718_VARIABLE_VLV_TIM_INT_1: 31.5643
+  response: 7E80562127B2867
+- expected_values:
+    P718_VARIABLE_VLV_TIM_INT_1: 31.69553
+  response: 7E80562127B2892
+- expected_values:
+    P718_VARIABLE_VLV_TIM_INT_1: 31.96713
+  response: 7E80562127B28EB

@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221212
+test_cases:
+- expected_values:
+    P718_KNOCK_SENS_CYL_2: 0.02937
+  response: 7E8076212120000968F
+- expected_values:
+    P718_KNOCK_SENS_CYL_2: 0.02992
+  response: '7E80762121200009965'
+- expected_values:
+    P718_KNOCK_SENS_CYL_2: 0.03203
+  response: 7E8076212120000A432
+- expected_values:
+    P718_KNOCK_SENS_CYL_2: 0.0324
+  response: 7E8076212120000A61E
+- expected_values:
+    P718_KNOCK_SENS_CYL_2: 0.03299
+  response: 7E8076212120000A91C
+- expected_values:
+    P718_KNOCK_SENS_CYL_2: 0.03347
+  response: 7E8076212120000AB97
+- expected_values:
+    P718_KNOCK_SENS_CYL_2: 0.03477
+  response: 7E8076212120000B23A
+- expected_values:
+    P718_KNOCK_SENS_CYL_2: 0.04994
+  response: '7E80762121200010000'
+- expected_values:
+    P718_KNOCK_SENS_CYL_2: 0.06339
+  response: 7E807621212000144F0

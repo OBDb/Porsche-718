@@ -1,0 +1,6 @@
+command_id: 752.7BC.220005|fc=1
+test_cases:
+- expected_values:
+    P718_PARKING_BRAKE_AIR: 1.894
+    P718_PARKING_BRAKE_AIR_GAP: 1.93
+  response: 7BC076200050766078A

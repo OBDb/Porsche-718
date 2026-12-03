@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2211D4|f=2012-
+test_cases:
+- expected_values:
+    P718_TURBOCHARGER_INLET_P: 399.21875
+  response: 7E8056211D413F6
+- expected_values:
+    P718_TURBOCHARGER_INLET_P: 404.0625
+  response: 7E8056211D41434
+- expected_values:
+    P718_TURBOCHARGER_INLET_P: 407.10938
+  response: 7E8056211D4145B
+- expected_values:
+    P718_TURBOCHARGER_INLET_P: 407.96875
+  response: 7E8056211D41466
+- expected_values:
+    P718_TURBOCHARGER_INLET_P: 408.35938
+  response: 7E8056211D4146B
+- expected_values:
+    P718_TURBOCHARGER_INLET_P: 414.92188
+  response: 7E8056211D414BF
+- expected_values:
+    P718_TURBOCHARGER_INLET_P: 416.40625
+  response: 7E8056211D414D2
+- expected_values:
+    P718_TURBOCHARGER_INLET_P: 666.64062
+  response: 7E8056211D42155
+- expected_values:
+    P718_TURBOCHARGER_INLET_P: 986.95312
+  response: 7E8056211D43159

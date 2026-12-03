@@ -1,0 +1,17 @@
+command_id: 7E0.2211BA
+test_cases:
+- expected_values:
+    P718_OIL_LEVEL_2: 52.964
+  response: 7E8056211BA33B9
+- expected_values:
+    P718_OIL_LEVEL_2: 53.016
+  response: 7E8056211BA33C6
+- expected_values:
+    P718_OIL_LEVEL_2: 53.08
+  response: 7E8056211BA33D6
+- expected_values:
+    P718_OIL_LEVEL_2: 55.028
+  response: 7E8056211BA35BD
+- expected_values:
+    P718_OIL_LEVEL_2: 66.864
+  response: 7E8056211BA414C

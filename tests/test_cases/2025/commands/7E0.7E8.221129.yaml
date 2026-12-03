@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221129
+test_cases:
+- expected_values:
+    P718_COMPRESSION_TEST_CYL_1: 16383.5
+  response: 7E8056211297FFF

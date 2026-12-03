@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211D2
+test_cases:
+- expected_values:
+    P718_HIGH_P_CTRL_ADPT: 0.0575
+  response: 7E8056211D20073
+- expected_values:
+    P718_HIGH_P_CTRL_ADPT: 0.0725
+  response: 7E8056211D20091
+- expected_values:
+    P718_HIGH_P_CTRL_ADPT: 0.077
+  response: 7E8056211D2009A
+- expected_values:
+    P718_HIGH_P_CTRL_ADPT: 0.078
+  response: 7E8056211D2009C

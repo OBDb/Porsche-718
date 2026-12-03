@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22155A
+test_cases:
+- expected_values:
+    P718_ENG_TORQUE: 1023.968
+  response: 7E80562155A7FFF

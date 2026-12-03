@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22177D
+test_cases:
+- expected_values:
+    P718_OIL_P_ACT: 384
+  response: 7E80562177D0F00

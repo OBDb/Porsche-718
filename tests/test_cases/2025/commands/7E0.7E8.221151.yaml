@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221151
+test_cases:
+- expected_values:
+    P718_EM_RPM_1: -100
+  response: 7E807621151FE3F7F9C
+- expected_values:
+    P718_EM_RPM_1: -100
+  response: 7E807621151FE3FFFBC

@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.22F40C
+test_cases:
+- expected_values:
+    P718_RPM: 0
+  response: 7E80562F40C0000
+- expected_values:
+    P718_RPM: 667.5
+  response: 7E80562F40C0A6E
+- expected_values:
+    P718_RPM: 676
+  response: 7E80562F40C0A90
+- expected_values:
+    P718_RPM: 683
+  response: 7E80562F40C0AAC
+- expected_values:
+    P718_RPM: 690
+  response: 7E80562F40C0AC8
+- expected_values:
+    P718_RPM: 694
+  response: 7E80562F40C0AD8
+- expected_values:
+    P718_RPM: 707
+  response: 7E80562F40C0B0C
+- expected_values:
+    P718_RPM: 763.5
+  response: 7E80562F40C0BEE
+- expected_values:
+    P718_RPM: 1531.5
+  response: 7E80562F40C17EE

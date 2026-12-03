@@ -1,0 +1,17 @@
+command_id: 7E0.221139
+test_cases:
+- expected_values:
+    P718_MEAN_INJ_QUANTITY_2: 163.84
+  response: '7E8056211394000'
+- expected_values:
+    P718_MEAN_INJ_QUANTITY_2: 166.27
+  response: 7E80562113940F3
+- expected_values:
+    P718_MEAN_INJ_QUANTITY_2: 167.69
+  response: '7E8056211394181'
+- expected_values:
+    P718_MEAN_INJ_QUANTITY_2: 169.84
+  response: '7E8056211394258'
+- expected_values:
+    P718_MEAN_INJ_QUANTITY_2: 170.12
+  response: '7E8056211394274'

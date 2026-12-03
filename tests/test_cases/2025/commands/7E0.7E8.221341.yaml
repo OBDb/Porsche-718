@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221341
+test_cases:
+- expected_values:
+    P718_CAMS_END: 17.4
+  response: '7E8056213410057'
+- expected_values:
+    P718_CAMS_END: 24.4
+  response: 7E805621341007A
+- expected_values:
+    P718_CAMS_END: 33.4
+  response: 7E80562134100A7
+- expected_values:
+    P718_CAMS_END: 59.8
+  response: 7E805621341012B
+- expected_values:
+    P718_CAMS_END: 63.4
+  response: 7E805621341013D
+- expected_values:
+    P718_CAMS_END: 73.6
+  response: '7E8056213410170'
+- expected_values:
+    P718_CAMS_END: 98.6
+  response: 7E80562134101ED
+- expected_values:
+    P718_CAMS_END: 131.4
+  response: '7E8056213410291'
+- expected_values:
+    P718_CAMS_END: 394.4
+  response: 7E80562134107B4
+- expected_values:
+    P718_CAMS_END: 6553.4
+  response: 7E8056213417FFF

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.222998
+test_cases:
+- expected_values:
+    P718_MANUAL_ENG_STARTS: 399
+  response: 7E805622998018F
+- expected_values:
+    P718_MANUAL_ENG_STARTS: 400
+  response: '7E8056229980190'

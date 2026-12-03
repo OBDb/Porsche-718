@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221272|fc=1,c=17
+test_cases:
+- expected_values:
+    P718_REAR_CAT_CONV_T_MAIN_CAT_CONV_MODEL_VALUE: 21.5
+  response: 7E8056212720B82
+- expected_values:
+    P718_REAR_CAT_CONV_T_MAIN_CAT_CONV_MODEL_VALUE: 356.3
+  response: '7E8056212721896'
+- expected_values:
+    P718_REAR_CAT_CONV_T_MAIN_CAT_CONV_MODEL_VALUE: 393.3
+  response: 7E8056212721A08
+- expected_values:
+    P718_REAR_CAT_CONV_T_MAIN_CAT_CONV_MODEL_VALUE: 411.6
+  response: 7E8056212721ABF

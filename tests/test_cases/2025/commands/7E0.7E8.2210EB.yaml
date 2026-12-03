@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2210EB
+test_cases:
+- expected_values:
+    P718_CRANK_ROT_ANG: 48.7
+  response: 7E8056210EB01E7
+- expected_values:
+    P718_CRANK_ROT_ANG: 49.5
+  response: 7E8056210EB01EF
+- expected_values:
+    P718_CRANK_ROT_ANG: 49.6
+  response: 7E8056210EB01F0
+- expected_values:
+    P718_CRANK_ROT_ANG: 49.7
+  response: 7E8056210EB01F1
+- expected_values:
+    P718_CRANK_ROT_ANG: 50.1
+  response: 7E8056210EB01F5
+- expected_values:
+    P718_CRANK_ROT_ANG: 50.2
+  response: 7E8056210EB01F6
+- expected_values:
+    P718_CRANK_ROT_ANG: 50.3
+  response: 7E8056210EB01F7
+- expected_values:
+    P718_CRANK_ROT_ANG: 64.6
+  response: 7E8056210EB0286
+- expected_values:
+    P718_CRANK_ROT_ANG: 120
+  response: 7E8056210EB04B0

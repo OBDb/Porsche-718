@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22100C|din=03
+test_cases:
+- expected_values:
+    P718_FUEL_LVL_2: 0
+  response: 7E80762100C0000028A
+- expected_values:
+    P718_FUEL_LVL_2: 655.35
+  response: 7E80762100CFFFFFF10
+- expected_values:
+    P718_FUEL_LVL_2: 655.35
+  response: 7E80762100CFFFFFFEC

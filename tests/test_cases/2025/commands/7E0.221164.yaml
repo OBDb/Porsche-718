@@ -1,0 +1,8 @@
+command_id: 7E0.221164
+test_cases:
+- expected_values:
+    P718_1164_RAW: 2072
+  response: '7E8056211640818'
+- expected_values:
+    P718_1164_RAW: 2073
+  response: '7E8056211640819'

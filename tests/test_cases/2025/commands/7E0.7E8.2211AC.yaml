@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2211AC
+test_cases:
+- expected_values:
+    P718_MAF_THROUGH_THROTTLE: 0
+  response: 7E8056211AC0000
+- expected_values:
+    P718_MAF_THROUGH_THROTTLE: 16.3
+  response: 7E8056211AC00A3
+- expected_values:
+    P718_MAF_THROUGH_THROTTLE: 17.9
+  response: 7E8056211AC00B3
+- expected_values:
+    P718_MAF_THROUGH_THROTTLE: 19.6
+  response: 7E8056211AC00C4
+- expected_values:
+    P718_MAF_THROUGH_THROTTLE: 20.6
+  response: 7E8056211AC00CE
+- expected_values:
+    P718_MAF_THROUGH_THROTTLE: 21.2
+  response: 7E8056211AC00D4
+- expected_values:
+    P718_MAF_THROUGH_THROTTLE: 21.3
+  response: 7E8056211AC00D5
+- expected_values:
+    P718_MAF_THROUGH_THROTTLE: 22.6
+  response: 7E8056211AC00E2
+- expected_values:
+    P718_MAF_THROUGH_THROTTLE: 93.1
+  response: 7E8056211AC03A3

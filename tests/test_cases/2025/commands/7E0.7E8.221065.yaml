@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.221065
+test_cases:
+- expected_values:
+    P718_CYL_HEAD_T: 69.2
+  response: 7E8056210650B7C
+- expected_values:
+    P718_CYL_HEAD_T: 69.56
+  response: 7E8056210650B7E
+- expected_values:
+    P718_CYL_HEAD_T: 96.92
+  response: 7E8056210650C16
+- expected_values:
+    P718_CYL_HEAD_T: 112.76
+  response: 7E8056210650C6E
+- expected_values:
+    P718_CYL_HEAD_T: 121.4
+  response: 7E8056210650C9E
+- expected_values:
+    P718_CYL_HEAD_T: 125.18
+  response: 7E8056210650CB3
+- expected_values:
+    P718_CYL_HEAD_T: 138.68
+  response: 7E8056210650CFE
+- expected_values:
+    P718_CYL_HEAD_T: 143.54
+  response: 7E8056210650D19
+- expected_values:
+    P718_CYL_HEAD_T: 148.94
+  response: 7E8056210650D37

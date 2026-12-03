@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2216C5
+test_cases:
+- expected_values:
+    P718_THROTTLE_REGULATOR: 1.10156
+  response: 7E8056216C5008D
+- expected_values:
+    P718_THROTTLE_REGULATOR: 1.35938
+  response: 7E8056216C500AE
+- expected_values:
+    P718_THROTTLE_REGULATOR: 1.44531
+  response: 7E8056216C500B9
+- expected_values:
+    P718_THROTTLE_REGULATOR: 1.67188
+  response: 7E8056216C500D6
+- expected_values:
+    P718_THROTTLE_REGULATOR: 1.69531
+  response: 7E8056216C500D9
+- expected_values:
+    P718_THROTTLE_REGULATOR: 2.22656
+  response: 7E8056216C5011D
+- expected_values:
+    P718_THROTTLE_REGULATOR: 2.5
+  response: 7E8056216C50140
+- expected_values:
+    P718_THROTTLE_REGULATOR: 2.63281
+  response: 7E8056216C50151
+- expected_values:
+    P718_THROTTLE_REGULATOR: 11.88281
+  response: 7E8056216C505F1

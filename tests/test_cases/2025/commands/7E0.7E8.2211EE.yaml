@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2211EE
+test_cases:
+- expected_values:
+    P718_P_BEFORE_THROTTLE_ACT: 984.0625
+  response: 7E8056211EE3134
+- expected_values:
+    P718_P_BEFORE_THROTTLE_ACT: 984.14062
+  response: 7E8056211EE3135
+- expected_values:
+    P718_P_BEFORE_THROTTLE_ACT: 984.21875
+  response: 7E8056211EE3136
+- expected_values:
+    P718_P_BEFORE_THROTTLE_ACT: 984.29688
+  response: 7E8056211EE3137
+- expected_values:
+    P718_P_BEFORE_THROTTLE_ACT: 984.375
+  response: 7E8056211EE3138
